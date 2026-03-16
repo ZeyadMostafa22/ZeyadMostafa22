@@ -1,8 +1,11 @@
 # Hi 👋 I'm Zeyad Mostafa
 
 💻 **Data Engineer**
+
 📊 Interested in **Data Engineering, Big Data**
+
 🎓 Computer and Systems Engineering Graduate
+
 🏫 Currently studying **Data Management at ITI**
 
 ---
@@ -51,14 +54,6 @@
 
 * Built **ETL pipelines with Python and SQL**
 * Processed data using **Spark distributed computing**
-
----
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ZeyadMostafa22\&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ZeyadMostafa22\&layout=compact)
 
 ---
 
