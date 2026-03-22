@@ -50,10 +50,6 @@
 * Supports **CRUD operations**
 * Implemented using **Linux Bash scripting**
 
-### ⚙️ Data Engineering Pipelines
-
-* Built **ETL pipelines with Python and SQL**
-* Processed data using **Spark distributed computing**
 
 ---
 
