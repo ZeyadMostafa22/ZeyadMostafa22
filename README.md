@@ -182,7 +182,6 @@
 
 | &nbsp;&nbsp;🏆&nbsp;&nbsp; | Achievement | Date |
 |:---:|:---|:---:|
-| 🥉 | **3rd Place** — 20th Undergraduate Research Forum (UGRF), Nile University · Top 15% of 800+ International Submissions — AI Deepfake Detection Platform | Aug 2025 |
 | ☁️ | **Google Cloud Certified** — Professional Data Engineer | Aug 2026 |
 | 🏅 | **Microsoft Fabric** Data Engineer Associate **(DP-700)** | Feb 2026 |
 | ⚡ | **Apache Airflow** Fundamentals — Astronomer | Jan 2026 |
